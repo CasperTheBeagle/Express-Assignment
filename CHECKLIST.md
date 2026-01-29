@@ -30,7 +30,7 @@
 6. [x] ทดสอบ error cases (invalid path, wrong method) - ได้ error จริงถูกต้อง
 
 ## 📁 Files Ready for GitHub
-- [x] `server.js` - Express server with GET /profiles endpoint
+- [x] `server.mjs` - Express server with GET /profiles endpoint (ES Modules)
 - [x] `package.json` - Dependencies and scripts
 - [x] `README.md` - Project documentation
 - [x] `ASSIGNMENT.MD` - Original requirements

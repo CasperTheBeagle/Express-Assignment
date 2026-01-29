@@ -15,6 +15,8 @@ npm start
 npm run dev
 ```
 
+**Note:** This project uses ES Modules (.mjs) for modern JavaScript standards (2026).
+
 ## API Endpoint
 
 ### GET /profiles
@@ -38,7 +40,9 @@ curl http://localhost:3000/profiles
 ```
 
 ## Project Structure
-- `server.js` - Main Express server
+- `server.mjs` - Main Express server (ES Modules)
 - `package.json` - Dependencies and scripts
 - `ASSIGNMENT.MD` - Assignment requirements
 - `ASSIGNMENT_PLAN.MD` - Development plan
+- `CHECKLIST.md` - Progress tracking
+- `IMPLEMENTATION.md` - Implementation log
